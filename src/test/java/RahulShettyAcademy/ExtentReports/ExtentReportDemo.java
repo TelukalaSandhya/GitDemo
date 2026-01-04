@@ -36,6 +36,9 @@ public class ExtentReportDemo {
 		WebDriver driver = new ChromeDriver();
 		driver.get("https://rahulshettyacademy.com");
 		System.out.println(driver.getTitle());
+		System.out.println("Statement 2");
+		System.out.println("Statement 3");
+		System.out.println("Statement 4");
 		driver.close();
 		test.fail("Result do not match");
 		extent.flush();
